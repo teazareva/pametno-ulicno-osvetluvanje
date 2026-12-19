@@ -9,6 +9,7 @@
 - **Возило:** 100 % (светилката над него + светилките напред)
 
 **Демо страница со видеа од макетата:** https://claude.ai/artifact/Eu7ebN8LhEPAhhKHoGc5Xj
+**Линк до презентацијата заедно со симулација** https://claude.ai/artifact/RLYd5GTcMmuzM2icgtJfpy 
 
 ## Структура
 
